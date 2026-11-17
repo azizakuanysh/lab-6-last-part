@@ -69,6 +69,9 @@ VITE_EMAILJS_PUBLIC_KEY=
 ```
 
 ## Screenshots
+<img width="1420" height="723" alt="Screenshot 2026-11-17 at 00 46 33" src="https://github.com/user-attachments/assets/7722b13e-7391-437f-94b3-e094c83f762c" />
+<img width="1428" height="723" alt="Screenshot 2026-11-17 at 00 45 48" src="https://github.com/user-attachments/assets/9156627a-b5e9-404a-b1dc-2e7e130e0da3" />
+<img width="1427" height="721" alt="Screenshot 2026-11-17 at 00 46 55" src="https://github.com/user-attachments/assets/e20a14df-dddb-4c38-b528-73db8b608315" />
 
 
 ## Authors
