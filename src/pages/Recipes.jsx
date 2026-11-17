@@ -114,7 +114,7 @@ export default function Recipes() {
       )}
 
       {/* Grid */}
-      <div className={gridStyle}>
+      <div style={gridStyle}>
         {filtered.map((r) => (
           <RecipeCard key={r.id} recipe={r} onClick={() => handleEditRecipe(r)} />
         ))}
